@@ -16,7 +16,7 @@
     "inspector": "npx @modelcontextprotocol/inspector build/mcp-server.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.7.0",
+    "@modelcontextprotocol/sdk": "1.25.2",
     "zod": "^3.22.4"
   },
   "devDependencies": {
